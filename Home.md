@@ -1,1 +1,1 @@
-Welcome to the front-end wiki!
+b3f2의 첫 web application, "어디갈까"의 프론트 위키입니다.
