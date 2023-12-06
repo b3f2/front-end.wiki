@@ -15,7 +15,7 @@ JSX라는 자바스크립트 확장 문법을 사용하여 View를 선언형으�
 JSP, Servlet, ASP, PHP등을 사용하는 전통적인 개발 방식이다.
 요청의 단위가 하나의 페이지이다. 
 
-![[React 개요 2023-12-03 16.56.04.excalidraw]]
+![image](https://github.com/b3f2/front-end/assets/62236034/49210cdf-b366-4e2c-a525-65e1a8ef3a34)
 
 단점: 브라우저 화면의 일부분만 갱신할 수 없다. 그러기위해서 전체 페이지를 다시 요청하고 전체 페이지를 갱신해야한다. 즉, HTTP 서버의 부하가 많이 발생한다.
 
@@ -33,7 +33,8 @@ JSP, Servlet, ASP, PHP등을 사용하는 전통적인 개발 방식이다.
 
 영속성을 가진 데이터 처리는 HTTP서버와 통신을 이용한다. 부드러운 화면전환이 특징이다.
 
-![[React 개요 2023-12-03 17.07.53.excalidraw]]
+![image](https://github.com/b3f2/front-end/assets/62236034/457134ad-0351-4c53-97d8-7a3415fd0b5f)
+
 
 
 ## SPA의 단점들..
